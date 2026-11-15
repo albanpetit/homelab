@@ -1,0 +1,3 @@
+[submodule "ecad/fan-controller/lib/espressif"]
+	path = ecad/fan-controller/lib/espressif
+	url = https://github.com/espressif/kicad-libraries.git
