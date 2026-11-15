@@ -20,3 +20,17 @@
 ## Python cache from macros
 __pycache__/
 *.pyc
+
+# KiCad
+## Local history (auto-created git repository)
+.history/
+.history_trim/
+## Backups and lock files
+_restore_backup_*/
+*.bak
+*.lck
+## Fabrication archive (rebuilt from the gerber folder)
+gerber.zip
+
+# SolidCraft
+*.sc.bak
