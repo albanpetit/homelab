@@ -31,6 +31,9 @@ _restore_backup_*/
 *.lck
 ## Fabrication archive (rebuilt from the gerber folder)
 gerber.zip
+## Local project settings and generated reports
+*.kicad_prl
+*.rpt
 
 # SolidCraft
 *.sc.bak
