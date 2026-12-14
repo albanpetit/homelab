@@ -27,13 +27,32 @@ __pycache__/
 .history_trim/
 ## Backups and lock files
 _restore_backup_*/
+*-backups/
 *.bak
+*-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.sch-bak
 *.lck
-## Fabrication archive (rebuilt from the gerber folder)
+## Autosave files (left behind after a crash)
+_autosave-*
+\#auto_saved_files\#
+_saved_*
+*-save.pro
+*-save.kicad_pcb
+## Caches (rebuilt automatically)
+fp-info-cache
+*-cache.lib
+*-cache.dcm
+## Fabrication outputs (regenerated from the board file)
+gerber/
 gerber.zip
 ## Local project settings and generated reports
 *.kicad_prl
 *.rpt
+## Netlists exported for simulation / external tools
+*.cir
+*.spice
 
 # SolidCraft
 *.sc.bak

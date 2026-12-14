@@ -276,6 +276,32 @@
 				)
 			)
 		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac7737c3-3497-4f62-8c9a-cc64163abddb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0743a6d-95de-4298-b496-d60afe9a164a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c6e4dac2-587c-4323-bc68-76702a013427")
 		(sheetname "/")
@@ -617,7 +643,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0752K3L"
+		(property "MPN" "RC0402FR-1352K3L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -649,6 +675,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "50a80e0c-7086-46ea-a056-fcad4b416c54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-1352K3L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9266a681-80dc-4050-8dbf-c8cdc44f70cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-9"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33f0598f-382a-4666-92d4-6f1f15dce6e7")
 			(effects
 				(font
 					(size 1 1)
@@ -839,6 +891,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2fba91f3-29bb-424f-87cf-a8d901b26eeb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "538-47053-1000"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22fcc49f-f3f8-4e03-aa08-a0602ecc4cbc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-22"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da4db1d2-2377-4980-9f7b-517c63c159a3")
 			(effects
 				(font
 					(size 1 1)
@@ -1258,6 +1336,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9cdde2a-7d0d-4ed8-b117-9d220597fee1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d0bfa35-d0ca-4c0c-ae9a-b77442fb4def")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f3e78224-f07a-46a1-bbcf-88c031e8d9bc")
 		(sheetname "/")
@@ -1469,6 +1573,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07140KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "580db596-377f-478d-83b6-774ff78e98df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-8"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e250994-8d92-43e5-ba5d-c0da5c629cf0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/5b2a57ee-3d41-4d40-b214-162f6da1ee7f")
 		(sheetname "/")
@@ -1641,7 +1771,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1673,6 +1803,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "93a016e0-27be-413a-a7fe-2108294b72dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f22714ce-d07e-4122-8b15-f625961f9712")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62058d11-2d37-4d3e-a0c7-82318f381ac2")
 			(effects
 				(font
 					(size 1 1)
@@ -2015,6 +2171,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2f10e8c-55b6-4410-92b8-670fcd62d12f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7714ac8f-c753-469a-964d-3ec85d5da8cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7f789f0a-7961-4bc7-8306-3b055338cb7c")
 		(sheetname "/")
@@ -2206,6 +2388,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "30f40a57-e797-42b5-ae46-94c1318dd768")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "621-P33772SDKZ13FA01"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "531c907a-ac0c-4945-9cc1-d94e4a8d227f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-2"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dfbf2ce-15aa-42b3-8d98-435063f6fb0f")
 			(effects
 				(font
 					(size 1 1)
@@ -3067,6 +3275,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d395457f-1121-44be-9ae0-13db363082eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2472de47-6fb6-4389-b487-7c078c55963b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/118b9e6a-970a-4931-972a-d1d2a03a66b5")
 		(sheetname "/fans/")
@@ -3372,7 +3606,7 @@
 				)
 			)
 		)
-		(property "MPN" "APXG160ARA101ME61G"
+		(property "MPN" "APXN160ARA101MF61G"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3404,6 +3638,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b258baa2-7615-49bd-919a-b356a6675097")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "661-XN160ARA101MF61G"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7307ce41-c0bf-4b4b-b836-e438e32416e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-34"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74f15db5-99bd-4bd2-a60e-f3fc8f5c5665")
 			(effects
 				(font
 					(size 1 1)
@@ -3859,7 +4119,7 @@
 				)
 			)
 		)
-		(property "MPN" "XAL4030-332MEC"
+		(property "MPN" "7843844020033"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3872,7 +4132,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Coilcraft"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3891,6 +4151,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "42eeaf53-54c5-4b40-8bc1-50ca2717a1c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "710-7843844020033"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "141c1220-375e-49a6-9909-1954aed2fc2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-24"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b054c041-efb4-4bd8-866f-9fd81070a991")
 			(effects
 				(font
 					(size 1 1)
@@ -4101,6 +4387,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0453a587-ba97-4186-bcfb-5e8c40dd0931")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "771-PCA9306DP-T"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93936090-b0e3-4cfd-b863-32833c8a1b42")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-2"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d380304-03e4-4410-8673-b6ffd75bd2cc")
 			(effects
 				(font
 					(size 1 1)
@@ -4494,6 +4806,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfabb325-0fad-4c4f-9197-fb989cf5e448")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e4d0651-814a-41e3-a750-91f6d66e8534")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/122c6cee-0dfe-499a-a489-15b175ad7ca6")
 		(sheetname "/")
@@ -4698,6 +5036,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3bf172e3-668b-48d8-b0d4-818adc8b518b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-071KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fff99b19-c576-40ca-ad95-dee0561d26db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-45"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef967722-08f1-46ab-878d-9fa39cbed113")
 			(effects
 				(font
 					(size 1 1)
@@ -4916,6 +5280,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402JRNPO9BN100"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6877d53f-afef-4399-acbe-b3eb0dcb2fb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-2"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89bcb819-66c3-4f7b-88e7-0b86d9b17a84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/90707742-bfcb-4e05-adba-7bb16cefcc2b")
 		(sheetname "/")
@@ -5120,6 +5510,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fbf79ca5-837c-4074-9607-36d24c5c7b67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0747RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8e1b611-ab93-4e6e-926d-a3840397d336")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-17"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5af8fd1d-8ca9-4360-8a1d-492316e28099")
 			(effects
 				(font
 					(size 1 1)
@@ -5458,6 +5874,32 @@
 				)
 			)
 		)
+		(property "Mouser" "710-61300411121"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7502d53e-aa87-4d72-a384-6aaf41b379eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-6"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fad4f01a-566d-4773-87ed-74b0a587d376")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/38de870b-4c0d-4ed1-adc9-d94ebcf93486")
 		(sheetname "/fans/")
@@ -5774,6 +6216,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fc744de-1e09-4102-990f-0e5117ecc00b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8487978-ec4b-48f3-910c-5eccd0f31aa1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/b15068dd-dc3d-48b5-8c1f-40374c4980cb")
 		(sheetname "/")
@@ -5985,6 +6453,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54f0fb56-031e-4d52-8e19-663b56877bb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "130ee97e-8ca1-45d1-8a4a-7c7e68934fac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/6e8d2ee5-5af6-41bb-bc53-efc49b80cca5")
 		(sheetname "/")
@@ -6157,7 +6651,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6189,6 +6683,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "37db19cf-b54f-4817-9d2b-de6990229575")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdd00b1e-a364-40f0-bb16-42b9cdd63890")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15854b08-1f97-4ba1-8d18-ffef64f2b653")
 			(effects
 				(font
 					(size 1 1)
@@ -6407,6 +6927,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0747RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6703347-de37-4de5-99ff-00b4dad09cdc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-17"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9bf055c-1eac-48fe-9723-43d62b029f9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/e7401574-e7f4-4cfd-9e1a-4a5508b6fefa")
 		(sheetname "/fans/")
@@ -6611,6 +7157,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a59e2b9e-a78f-4024-8b58-668c3fb6f53e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ab9c7a1-0a1e-4294-9a6d-2d8f8531dfb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebff8901-82f4-49d3-8e94-1916445dbdf5")
 			(effects
 				(font
 					(size 1 1)
@@ -6829,6 +7401,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1223520-4b22-4913-a078-933a5feeddfd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "162cd997-bf7a-4460-ab54-168fd1989d60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/94381394-c3be-413c-82de-2d42037ab917")
 		(sheetname "/fans/")
@@ -6988,7 +7586,7 @@
 				)
 			)
 		)
-		(property "MPN" "2N7002LT1G"
+		(property "MPN" "2N7002-7-F"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7001,7 +7599,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Diodes Inc."
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7020,6 +7618,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "449f9c84-0d27-43b9-a814-7e62efbc08a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "621-2N7002-F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76b288f9-38f9-4499-917d-0199ab732de9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-4"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fb6541d-198e-4bb7-8a36-d6eed0bd7385")
 			(effects
 				(font
 					(size 1 1)
@@ -7462,6 +8086,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b16c48c-f3b7-4f51-ab74-6a21a832932e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d75ff98c-4e65-447a-9415-4cff12e48041")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f123d377-d35c-4689-bf3a-2ebb39199021")
 		(sheetname "/")
@@ -7666,6 +8316,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "de4c34a6-12d8-4850-804d-34079c83fbb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-07100RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c39eee13-c483-4e1c-a5d8-7a820589c843")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-12"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1bce603-a30b-4cec-895a-700e7c4be27a")
 			(effects
 				(font
 					(size 1 1)
@@ -7884,6 +8560,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402JRNPO9BN102"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eedc26a5-9438-4314-96e2-f978ddefb9ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-5"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf1f4473-e665-4244-9178-709c305e35dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/889821cc-04b9-439f-878f-c3e964d70b51")
 		(sheetname "/fans/")
@@ -8075,6 +8777,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d4e90e43-64c8-4a01-9a4f-f31f94ff5b1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7f475d8-277d-40d1-b309-0060d76fe559")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf319924-c237-44a6-b0d0-2b62c0b1c17e")
 			(effects
 				(font
 					(size 1 1)
@@ -8439,6 +9167,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "907d3bc4-4e4a-4394-b83f-48ed68c108dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34f75420-e71b-4f4f-bd32-b4caeb1e5cf2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/e82c5454-833c-4f5a-ab8d-0dbb625f0669")
 		(sheetname "/fans/")
@@ -8643,6 +9397,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0bdc6d53-f235-4b4f-9016-959bb16f8d2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-07100RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d256997-5cc7-4457-b22a-c19713e2f999")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-12"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "559e67ca-0e54-4ad0-863f-993620284642")
 			(effects
 				(font
 					(size 1 1)
@@ -8861,6 +9641,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-071KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58d97d3f-ef5c-4ed9-82b6-f555cd76d0dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-45"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cecdec2-7bd6-4502-9d23-8c071bd05fd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/cf862714-eb5e-47c5-983f-df6c146e859e")
 		(sheetname "/fans/")
@@ -9052,6 +9858,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "139cf7d4-8941-47be-b607-60f37899df45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "710-61300411121"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95a162cf-8d1b-4dc1-8c76-c5b76cfe9bde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-6"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b2196bc-7fda-4011-8745-fd2a7d96fdbc")
 			(effects
 				(font
 					(size 1 1)
@@ -9459,7 +10291,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB105"
+		(property "MPN" "CC0603KRX7R8BB105"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9491,6 +10323,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "59d04541-8754-44de-af22-1619321d3c00")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC603KRX7R8BB105"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0977f8b-5e8f-45a2-8b74-44f6e4562021")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-1"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d3664a4-6a76-4b81-9d18-329f2ef714eb")
 			(effects
 				(font
 					(size 1 1)
@@ -9709,6 +10567,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402JRNPO9BN102"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f82a773-8a42-4c58-b3c0-8ec8477717a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-5"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30002041-0ce4-498c-a6d1-2166bfb4881d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/782a2598-dc05-4c8c-bef1-5764d3420968")
 		(sheetname "/fans/")
@@ -9900,6 +10784,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "81d27e9f-7976-4dfe-ad28-8b7416453c04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "595-SN74AHCT125DGVR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba046e5e-dc36-4fed-8efd-0aa1bed8c85e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-31"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e2de60b-c205-40cc-890c-bec3df7cfc25")
 			(effects
 				(font
 					(size 1 1)
@@ -10362,7 +11272,7 @@
 				)
 			)
 		)
-		(property "MPN" "APXG160ARA101ME61G"
+		(property "MPN" "APXN160ARA101MF61G"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10394,6 +11304,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "39bcf55b-e038-4852-a3b4-2c5403d66b04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "661-XN160ARA101MF61G"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28e7e8d5-c302-4225-8a07-10ddd93e53f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-34"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18956c21-d2c7-4236-a48c-ac48993e31c0")
 			(effects
 				(font
 					(size 1 1)
@@ -10862,7 +11798,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10894,6 +11830,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2d0d305f-27d3-4a94-8fcb-8260324b7485")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77ff87a6-3625-42f7-9ebd-e99bc4514e5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ab3602d-a45e-4686-adf7-f9f10b8ae9ca")
 			(effects
 				(font
 					(size 1 1)
@@ -11112,6 +12074,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "341d0559-8e0b-4559-9b93-4b57826a0c3a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f70e822-bdce-4ced-8724-39c897086510")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/fcad497f-3c80-4cd9-96db-35787e33c235")
 		(sheetname "/fans/")
@@ -11316,6 +12304,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "92f8747f-0e59-46af-9335-de83d33e79d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402JRNPO9BN102"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90470e12-296c-4960-b4dc-6f8f5230b860")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-5"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5d0cf20-86cb-40b4-8789-fd3a0fe1d88b")
 			(effects
 				(font
 					(size 1 1)
@@ -11534,6 +12548,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07100KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e92b7733-26a8-4f68-b0ac-0f62ae361e14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-11"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48f593dc-9470-4b24-b33b-edbfb783bd6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b121e19e-8075-40cf-9321-d55523535a51")
 		(sheetname "/")
@@ -11745,6 +12785,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07100RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "339a4da9-292c-4bab-8539-6a4b441a34e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-12"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9217754-4086-4cb4-8a85-2179929f2fd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/992547f5-5151-4396-bdc1-b8a13cc03804")
 		(sheetname "/fans/")
@@ -11896,7 +12962,7 @@
 				)
 			)
 		)
-		(property "MPN" "KMR221GLFS"
+		(property "MPN" "KMR231GLFS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11928,6 +12994,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "35613c84-115a-4be9-944e-949bddb3d081")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "611-KMR231G-LFS"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4138ad4e-c6f6-48fe-bafb-d7fdd9e7aca4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-10"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "000ea2de-ae02-40b4-8442-150271a8d999")
 			(effects
 				(font
 					(size 1 1)
@@ -12200,7 +13292,7 @@
 				)
 			)
 		)
-		(property "MPN" "2N7002LT1G"
+		(property "MPN" "2N7002-7-F"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12213,7 +13305,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Diodes Inc."
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12232,6 +13324,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "639a8e5f-857e-4ffc-94e3-b7c2334cd49d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "621-2N7002-F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9243e02d-a31e-492a-a595-76d12667d435")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-4"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcd20f47-09c6-4c1b-973d-edddfac70bd9")
 			(effects
 				(font
 					(size 1 1)
@@ -12635,7 +13753,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB105"
+		(property "MPN" "CC0603KRX7R8BB105"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12667,6 +13785,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e7f8fe65-4ce5-4d89-b804-0a2e5e39beb6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC603KRX7R8BB105"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c94b6ea0-ee38-4446-b080-2c7e2d26a2ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ff5e925-6f34-48a5-9d69-39c0b045dfad")
 			(effects
 				(font
 					(size 1 1)
@@ -12885,6 +14029,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93fa3d2b-6a0e-4733-bf87-64783b99b75b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc789cda-c841-4b22-8e2d-9d2fa042ce4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f07ff570-86dc-480a-ba4e-ce330e096e8a")
 		(sheetname "/")
@@ -13096,6 +14266,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2ef8a89-0425-4093-bdd0-8703dfdfa532")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "701016dc-3a09-4d16-a1a7-4223d278bf21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/ef8c4149-59ba-4c8e-a12e-8ffd1b2f2038")
 		(sheetname "/")
@@ -13279,6 +14475,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "03e305b3-177d-4161-9c7f-4399560dc751")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "621-DMN3009SFG-7"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc28660a-2d9d-4673-a32a-cf91788c5f50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e79ad53-4978-4a1e-9ebf-ea49da71a4f2")
 			(effects
 				(font
 					(size 1 1)
@@ -13681,7 +14903,7 @@
 				)
 			)
 		)
-		(property "MPN" "NCP15XH103F03RC"
+		(property "MPN" "NCU15XH103F60RC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13713,6 +14935,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4c485955-2bd4-4734-a318-b5ef7c307e0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "81-NCU15XH103F60RC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "926510a6-bff4-4f34-9a4f-38ad26c6e3c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-25"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0f36092-9eeb-4108-a15d-58bf043dcde2")
 			(effects
 				(font
 					(size 1 1)
@@ -13892,7 +15140,7 @@
 				)
 			)
 		)
-		(property "MPN" "WSLP12065L000FEA"
+		(property "MPN" "PE1206FRM7W0R005L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13905,7 +15153,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13924,6 +15172,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "02b9f1a6-fbe9-4513-a316-948c3b7112e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-PE1206FRM7W0R005"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6ba1aaa-afd4-488c-be4b-9ecb77df63cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-27"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5d7890d-50ca-4add-a1ad-dc9b1b0f1b19")
 			(effects
 				(font
 					(size 1 1)
@@ -14142,6 +15416,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82525089-cce3-4585-ad6c-38bf78e77562")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91c9af1d-f08d-4a4e-8eda-c19465fd61dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/dddda7d5-6b47-4aa6-9e9b-28bd89146361")
 		(sheetname "/")
@@ -14346,6 +15646,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "13183b19-6b8e-4de8-9ec2-c5118f083a7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-075K1L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8dd826ed-933d-4ec0-b5dd-f63db4896883")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc73a13c-bcb8-4366-95c9-70f73bf57d8d")
 			(effects
 				(font
 					(size 1 1)
@@ -14564,6 +15890,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402JRNPO9BN100"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18a9a8d7-5599-45f9-bf1b-834c5c396ea9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-2"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecf48646-e1de-413d-8b84-2c9585cc0fca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0282e692-eb65-442a-9bfc-583db1733fad")
 		(sheetname "/")
@@ -14775,6 +16127,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f327bc8-e50b-4dbc-8654-fe03284f695e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e557979-6728-4b17-9aaf-dfc0988df761")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/caa15487-0681-4de4-9aee-86f98e29045c")
 		(sheetname "/fans/")
@@ -14947,7 +16325,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14979,6 +16357,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f0889dad-154a-4681-8a44-9e232e362c3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92fbc0f2-159e-47e8-bb70-da459daae7e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adae59ed-d1b2-4c76-ac1d-b904180bfb61")
 			(effects
 				(font
 					(size 1 1)
@@ -15145,7 +16549,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPD2E2U06DCKR"
+		(property "MPN" "TPD2E2U06QDCKRQ1"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15177,6 +16581,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b3446167-6fbf-4e63-b994-20d0e92c4fe6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "595-TPD2E2U06QDCKRQ1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8d52c15-ec83-441d-9d1f-dc642da80011")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-32"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ead3529e-3661-4a99-bb37-07e980864a32")
 			(effects
 				(font
 					(size 1 1)
@@ -15557,7 +16987,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15589,6 +17019,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ad102ff7-45dc-4fbb-a110-846f308cffb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e5d7b02-1c00-4114-af60-2e8167f48113")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e494f502-09f4-4e1c-98ab-02fe30665ce2")
 			(effects
 				(font
 					(size 1 1)
@@ -15768,7 +17224,7 @@
 				)
 			)
 		)
-		(property "MPN" "APXG160ARA101ME61G"
+		(property "MPN" "APXN160ARA101MF61G"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15800,6 +17256,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "84386dd3-2ba4-430c-8351-b34f4b88b3db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "661-XN160ARA101MF61G"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8177a5e2-9d7f-4ae9-913a-08e284209916")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-34"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f148413d-1fd6-4522-86ec-5aaf295e215e")
 			(effects
 				(font
 					(size 1 1)
@@ -16307,6 +17789,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0731K6L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cadc1c4-4e44-4b02-907a-d2b0314a80d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-7"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5a08d3e-6450-429b-815b-24a6e2e82ead")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/ed66df54-f0b9-4a75-9532-24461d83109f")
 		(sheetname "/")
@@ -16511,6 +18019,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d774e5d9-ad92-459f-91bc-1193e984dd66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26fddfb0-001e-4967-b452-c993654d8b76")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9faecb3-b652-4c91-9a62-452f7e2d71bd")
 			(effects
 				(font
 					(size 1 1)
@@ -16729,6 +18263,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-075K1L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8d6d73f-1b11-479a-90e8-d4aaf43466ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e0b9f5f-433f-4d3b-9805-3cb9e19fe603")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/049cd4c4-a2c4-4661-b837-04bd87c4f99c")
 		(sheetname "/")
@@ -16933,6 +18493,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "af84a6fa-e42a-4911-94dc-acc293dc48a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6382a029-573b-44cf-a6b4-a7157efe2ced")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11c1ee9e-68f1-43b1-9ea1-16dfa85c0f61")
 			(effects
 				(font
 					(size 1 1)
@@ -17151,6 +18737,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07100KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56a2f365-1cab-47d9-a0ba-14cc67a7f41f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-11"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "095d99f5-1818-4b05-9c47-15710c6c8c62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d0535a22-2eb1-4133-97b3-351491819813")
 		(sheetname "/")
@@ -17342,6 +18954,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2dfb176e-6e64-4ba4-a629-995c3b7f4374")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78300e38-fcb6-4bd8-8f14-722cc90e300e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8124d0a6-c773-4128-8486-d36143a71c7f")
 			(effects
 				(font
 					(size 1 1)
@@ -17706,6 +19344,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91dc3ce0-6ae2-48a5-af14-b3a5e15039dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e33732f2-c6db-4860-bfb2-e702948a4152")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/1c21bfdf-8042-4001-b0de-30143f40031e")
 		(sheetname "/fans/")
@@ -17910,6 +19574,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "27bd5085-e4cf-4609-8e4b-17068c3ee1f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2adda5d-e2bf-44f9-94fc-f1c730b05b71")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b74c5814-c326-41bb-9103-02d37d2653a5")
 			(effects
 				(font
 					(size 1 1)
@@ -18385,6 +20075,32 @@
 				)
 			)
 		)
+		(property "Mouser" "595-TPS62933DRLR"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d5c8080-69c0-4379-9ec6-2224eb89c1e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-28"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71a5f3b0-b2dd-4578-8e7b-702cbc6c2f16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?583*")
 		(path "/09eb3afa-6c2d-49f6-9ead-5540e09840eb")
 		(sheetname "/")
@@ -18708,7 +20424,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18740,6 +20456,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cb36b8e4-c494-443d-b4bb-03ff5abcd808")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a764cb3-b66c-4118-a379-d44cac75a396")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c846958-1c82-483f-8225-14bf6ec1a262")
 			(effects
 				(font
 					(size 1 1)
@@ -18958,6 +20700,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07200KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f248f95a-6ec7-478b-9dd9-3a120476e487")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-13"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14ecba29-50ec-49c4-9fbd-e3210ef67d03")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/3a4a3dc1-5970-4d89-b119-5e723b596435")
 		(sheetname "/")
@@ -19162,6 +20930,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5a7d9feb-ae9b-4b2e-a6de-ddd7344f3279")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC0402KRX79BB333"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "183cdb86-695d-4f7e-9164-4adefe26385a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7373adb0-4364-4a16-bafc-b807b74db079")
 			(effects
 				(font
 					(size 1 1)
@@ -19380,6 +21174,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53cd52bb-6034-406c-ba9f-9268e203cbb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-14"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "528839aa-c7c8-496d-b081-784faf03a36d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/282a6c9a-be98-46da-b705-3ddb6b5ac377")
 		(sheetname "/")
@@ -19552,7 +21372,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19584,6 +21404,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9b28bf60-ed23-4418-a3cc-ab469dddb2bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09b3c861-ec51-4a09-9263-6839c08218d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c5bb077-36c2-45af-b5e0-1bff0f0e3647")
 			(effects
 				(font
 					(size 1 1)
@@ -19901,6 +21747,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07100RL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a14462e-5914-4578-8424-5da30828b4bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-12"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "284499db-5f7e-4fdc-9709-e169fbf75505")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7fb61b46-eff3-4b53-842b-097eaa6e81cc")
 		(sheetname "/")
@@ -20084,6 +21956,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "da0f522c-d2ae-4c4a-a49b-ecd02bc2bd21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "538-47053-1000"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f6b2cf0-0797-43e3-9373-32f951cc2b78")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-22"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4977a78-4734-411b-a786-dcffbcc20691")
 			(effects
 				(font
 					(size 1 1)
@@ -20475,6 +22373,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e882960f-c78d-43f6-ba92-a8e88ec5a4a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "621-DMN3009SFG-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11870fee-480b-4c1d-bbcb-c86922331045")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-3"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af6e52b5-a629-422b-8356-87c49ff658f2")
 			(effects
 				(font
 					(size 1 1)
@@ -20929,6 +22853,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "932886e5-707d-4ac9-93c5-908abcc69a4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d13dc5bd-fa0b-4050-8803-87c2c4ada349")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/91313a57-83f0-4e9b-b129-fd1164acbb79")
 		(sheetname "/")
@@ -21088,7 +23038,7 @@
 				)
 			)
 		)
-		(property "MPN" "2N7002LT1G"
+		(property "MPN" "2N7002-7-F"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21101,7 +23051,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Diodes Inc."
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21120,6 +23070,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f938c91b-46ed-414f-a5ef-5f838285aa98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "621-2N7002-F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "878ba740-7ab1-4555-81a9-26982d3dd9c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-4"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b77d69a-7f58-455b-bf85-48a2079655df")
 			(effects
 				(font
 					(size 1 1)
@@ -21562,6 +23538,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC0402KRX79BB333"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6770ef15-6992-44e7-ab12-753b1a54d633")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-3"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd8c71a2-3bc9-401a-b0c9-32a0ee99f2e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7803f7be-6788-4007-b63d-5859abadb888")
 		(sheetname "/")
@@ -21753,6 +23755,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2532f5d4-8afe-4663-a550-c50c51739043")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "710-61300411121"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "614a33b4-2666-43aa-8957-7df3cd40f954")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-6"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a79c074f-4f40-4571-b95f-6d1817961bb9")
 			(effects
 				(font
 					(size 1 1)
@@ -22048,6 +24076,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "60157da1-2a91-46b4-afe7-1b101683fb89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "538-47053-1000"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43f9adfe-7594-4283-8c14-43b467ff9444")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-22"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a11ca30b-031f-43e5-9fd6-149e27b693c3")
 			(effects
 				(font
 					(size 1 1)
@@ -22589,6 +24643,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0747RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7c86dbf-b273-442c-86c8-1ccb2582e4ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-17"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e888c0f-20c0-4ef7-9df9-b3899416a086")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/64abf63d-5e53-4e92-abf1-d3698e334cdb")
 		(sheetname "/fans/")
@@ -22761,7 +24841,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22793,6 +24873,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "294bf8b8-13b0-478f-a0e1-cf730c5baf27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0a20507-9de3-4d36-a43f-cd395698575c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4370afd8-8cab-4b18-b34b-39a60779f0d8")
 			(effects
 				(font
 					(size 1 1)
@@ -23011,6 +25117,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b55c099e-ead2-46dc-b0fb-3cde4a89cce5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb4c5f22-aea4-4b5c-b2ed-a0e6f76bb793")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7d431e56-f964-4aeb-880c-0eec1709addb")
 		(sheetname "/")
@@ -23222,6 +25354,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89f1e432-7945-4178-aa96-d665a07ccaf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a867b93-0dfc-4c45-8984-0f977ec4da3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cffb48d0-4323-4c9f-b6e5-1d49b9e958d9")
 		(sheetname "/")
@@ -23394,7 +25552,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23426,6 +25584,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3645237b-bcae-42c3-9b58-89e3c6efe715")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d2db286-e4fe-4f5f-9542-025045bfd23d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73423355-0e1d-486c-b16e-706dea3a3bac")
 			(effects
 				(font
 					(size 1 1)
@@ -23592,7 +25776,7 @@
 				)
 			)
 		)
-		(property "MPN" "XAL4030-222MEC"
+		(property "MPN" "7843844020022"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23605,7 +25789,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Coilcraft"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23624,6 +25808,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "96a201da-9ff6-49cb-bf53-dde40d3ff859")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "710-7843844020022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fabe49f2-9519-48a9-bcd8-fad4431601c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-23"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60be8192-f8ec-4094-b8c3-c3862ebb81c5")
 			(effects
 				(font
 					(size 1 1)
@@ -23798,7 +26008,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESP32-C3-MINI-1U-N4"
+		(property "MPN" "ESP32-C3-MINI-1U-N4X"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23830,6 +26040,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3f8fe2d3-7d5f-467a-bc31-059c77d3bf13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "356-ESP32C3MINI1UN4X"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e6cc542-9d90-4d0d-b7a5-d509055c7537")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-30"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dab1136-9fb3-4fb4-a4d8-4f871b590307")
 			(effects
 				(font
 					(size 1 1)
@@ -24710,7 +26946,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPD2E2U06DCKR"
+		(property "MPN" "TPD2E2U06QDCKRQ1"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24742,6 +26978,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "17e5871c-b3b6-445e-88ca-62651bfedb44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "595-TPD2E2U06QDCKRQ1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cec09a55-0dd9-4728-9f7b-bbd24e14f529")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-32"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f84e564-9d7c-4a1e-ae4b-4d5cfdeb23d9")
 			(effects
 				(font
 					(size 1 1)
@@ -25294,6 +27556,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41626629-8d90-4f4f-9f1c-222a0005cd5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb30b760-a674-408d-9123-cac5ad68f1ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/b0876560-0d49-46bd-90ef-5e13d32335dd")
 		(sheetname "/fans/")
@@ -25466,7 +27754,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25498,6 +27786,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1a2b87e5-6a2a-41aa-8822-f7265174b524")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19033268-4535-4d51-99bc-64a8de8aa01b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb5ea0c3-d8c4-494b-a5e6-add3068753e5")
 			(effects
 				(font
 					(size 1 1)
@@ -25656,7 +27970,7 @@
 				)
 			)
 		)
-		(property "MPN" "KMR221GLFS"
+		(property "MPN" "KMR231GLFS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25688,6 +28002,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7f43095e-97bf-49ff-9902-d222325768aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "611-KMR231G-LFS"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cb25498-c1bd-4afa-ad99-a06ed63abf8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-10"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90ad2626-7efe-4fbe-bec1-0f482ff77c94")
 			(effects
 				(font
 					(size 1 1)
@@ -26012,6 +28352,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-071KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76a333be-4361-4f75-ac8f-f114097ad792")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-45"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1950d312-80cd-48f2-9449-ca41101c5fc6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/ba16152c-c521-4e24-aec1-a12d188f7a8d")
 		(sheetname "/fans/")
@@ -26184,7 +28550,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26216,6 +28582,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97d80c00-2ba6-4c70-ab26-674545b325e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d48a1855-795a-40c6-9371-e8a50c228f48")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b015211c-4f65-4e71-b755-d8c4b39cc972")
 			(effects
 				(font
 					(size 1 1)
@@ -26434,6 +28826,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1af0d8c-66a8-4fa0-8f28-265671d8bea9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99fc84a3-d09d-4f11-980f-004e05cc328b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/45d451f1-ca5d-4927-b81d-91f3e988aad3")
 		(sheetname "/fans/")
@@ -26606,7 +29024,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26638,6 +29056,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "608e0283-2425-4d94-a9df-2ff4ebfe398b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57547d1d-cf84-4446-a8bc-e6127a69bb2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ece75c3a-5db4-47c0-b0e8-2934cbc50186")
 			(effects
 				(font
 					(size 1 1)
@@ -26856,6 +29300,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f499e8ba-89b9-4037-9efa-50f51bed34b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "825eb87e-64ef-4680-8aa0-ccf19971d0e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/87e35a52-4a48-4abc-a0be-5cde7c0017c3")
 		(sheetname "/fans/")
@@ -27067,6 +29537,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d30e6d52-9e81-4634-9c7a-f22de3486f0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0164974b-1c55-4c2c-96c5-25e8f0cf33d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/964b2601-0ffe-4a9d-858e-031447840732")
 		(sheetname "/")
@@ -27239,7 +29735,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27271,6 +29767,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "86c86c11-96e9-4a37-8ee4-33e3af31c0a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac4e2aab-18a5-4d00-9856-00b8abb60b5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ecf876d-01fd-4f38-a061-bf01b8993ee8")
 			(effects
 				(font
 					(size 1 1)
@@ -27469,6 +29991,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c3b56c55-2336-40ea-ac2d-e07c5c86e592")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c54220f7-69a8-4d0f-8a08-4944f1d41335")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd3ac48d-28a6-4f40-8654-8f47fe528875")
 			(effects
 				(font
 					(size 1 1)
@@ -27700,6 +30248,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "574669d1-e282-4839-89c8-c9a841791a1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d34fe98-10e6-4c94-a181-5e9b6a12e797")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d516f468-59bc-4445-8782-a210ec12851a")
 		(sheetname "/")
@@ -27911,6 +30485,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e62ae783-0966-47d6-8299-a353095dac08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61847adb-fc6f-434d-8d67-6406b25c1669")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/e924683e-3dcb-437e-a5d6-40c7d606cab8")
 		(sheetname "/fans/")
@@ -28094,6 +30694,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3e7ed5d5-325e-4a40-ab2b-be6143f0db95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "656-DX07S016JA1R1500"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa43b7d1-acb7-47f2-af18-ecf99e126641")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-14"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64ff4eb9-4f2b-426e-87a8-e37686b25e86")
 			(effects
 				(font
 					(size 1 1)
@@ -28636,6 +31262,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e877398-9df0-4122-82eb-54a1ff4a3501")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acd94d02-1ccc-43ea-85ed-1d8738711b04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/182bc8b8-1e25-4333-a805-c98d95897a35")
 		(sheetname "/")
@@ -28840,6 +31492,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "69fb8d5f-de71-41bb-9519-7e241e54c693")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0722K1L"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94c80b9f-2a4b-41af-b6f1-4184aab54d17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-10"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20e9a5c4-2786-45fe-a39c-a7003eb62091")
 			(effects
 				(font
 					(size 1 1)
@@ -29058,6 +31736,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ed09bb9-cdc9-4d14-b1ab-2e94269eca53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91ce40a7-f527-4cd9-a49f-b735a791112a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/0d6e9ea8-82d0-44d4-bc6a-ebfa1a25b254")
 		(sheetname "/")
@@ -29269,6 +31973,32 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-071KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f7711e5-1c02-4d03-8df7-0820e95fa7fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "A-45"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1955025c-fe63-4f04-ab01-b1173822d74f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9b8a612a-a538-41ae-b8fa-18ebdf5214be/b600414a-ae1d-40d9-a2f2-66f4bd77d82d")
 		(sheetname "/fans/")
@@ -29454,6 +32184,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e1fbf926-8512-412e-814a-a24385b132af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "595-TPS62933DRLR"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5e855fe-4839-41e8-9599-c9b38848953f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "B-28"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d585f2c-a3b1-4945-b306-26834ab06934")
 			(effects
 				(font
 					(size 1 1)
@@ -29816,6 +32572,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "86701e84-47db-45d5-88eb-e1fcf72e39ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402JRNPO9BN101"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04394972-a47f-4001-81c6-c49c80747e01")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sachet" "C-8"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7394bb8d-7acc-440e-88f6-a0dfdb01f59c")
 			(effects
 				(font
 					(size 1 1)

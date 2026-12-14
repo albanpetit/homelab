@@ -9649,6 +9649,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402JRNPO9BN100"
+			(at 91.44 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-2"
+			(at 91.44 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bca57af1-b252-486b-9319-f8f8cbc05b53")
 		)
@@ -9767,6 +9789,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 78.74 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-075K1L"
+			(at 78.74 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-3"
 			(at 78.74 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9967,6 +10011,28 @@
 				)
 			)
 		)
+		(property "Mouser" "595-TPS62933DRLR"
+			(at 165.1 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-28"
+			(at 165.1 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "c854cd70-1e89-4d67-95e1-53f17ab7beab")
 		)
@@ -10076,7 +10142,7 @@
 				)
 			)
 		)
-		(property "MPN" "WSLP12065L000FEA"
+		(property "MPN" "PE1206FRM7W0R005L"
 			(at 95.25 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -10087,7 +10153,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Yageo"
 			(at 95.25 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -10099,6 +10165,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 95.25 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-PE1206FRM7W0R005"
+			(at 95.25 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-27"
 			(at 95.25 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -10227,6 +10315,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 200.66 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 200.66 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
 			(at 200.66 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -10431,6 +10541,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 123.19 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 123.19 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
 			(at 123.19 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10646,6 +10778,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 139.7 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 139.7 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fab1765b-d6fe-44cf-9793-25688a549a66")
 		)
@@ -10750,6 +10904,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 118.11 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 118.11 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
 			(at 118.11 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -11109,6 +11285,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 118.11 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0710RL"
+			(at 118.11 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-14"
 			(at 118.11 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11591,7 +11789,7 @@
 				)
 			)
 		)
-		(property "MPN" "NCP15XH103F03RC"
+		(property "MPN" "NCU15XH103F60RC"
 			(at 137.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11614,6 +11812,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 137.16 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "81-NCU15XH103F60RC"
+			(at 137.16 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-25"
 			(at 137.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11750,6 +11970,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07200KL"
+			(at 175.26 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-13"
+			(at 175.26 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d9fcbd0-e074-4f90-b9a5-348a154f196e")
 		)
@@ -11854,6 +12096,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 227.33 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 227.33 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
 			(at 227.33 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -11969,6 +12233,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "771-PCA9306DP-T"
+			(at 177.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-2"
 			(at 177.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -12235,7 +12521,7 @@
 				)
 			)
 		)
-		(property "MPN" "KMR221GLFS"
+		(property "MPN" "KMR231GLFS"
 			(at 269.24 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12258,6 +12544,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 269.24 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "611-KMR231G-LFS"
+			(at 269.24 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-10"
 			(at 269.24 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12362,7 +12670,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 97.79 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12385,6 +12693,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 97.79 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
 			(at 97.79 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12489,7 +12819,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 25.4 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12512,6 +12842,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 25.4 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 25.4 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
 			(at 25.4 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12628,6 +12980,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 111.76 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "621-DMN3009SFG-7"
+			(at 111.76 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-3"
 			(at 111.76 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -12843,6 +13217,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 148.59 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-07140KL"
+			(at 148.59 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-8"
 			(at 148.59 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13367,6 +13763,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-075K1L"
+			(at 86.36 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-3"
+			(at 86.36 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "673764aa-cdd7-48b3-873f-4617f16bea97")
 		)
@@ -13485,6 +13903,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 162.56 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 162.56 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
 			(at 162.56 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13622,6 +14062,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC0402KRX79BB333"
+			(at 153.67 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-3"
+			(at 153.67 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7087c17e-b556-4fd7-b537-f3f399ebf0a2")
 		)
@@ -13714,7 +14176,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 223.52 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13737,6 +14199,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 223.52 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 223.52 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
 			(at 223.52 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13874,6 +14358,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC0402KRX79BB333"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-3"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d76f7bb0-d25a-4b6b-93b1-4e65c8c079fa")
 		)
@@ -13989,6 +14495,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 228.6 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 228.6 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
 			(at 228.6 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14203,6 +14731,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 30.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 30.48 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af2b9a3b-d16a-4d42-b863-9c72e5ca5550")
 		)
@@ -14319,6 +14869,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 132.08 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-07100RL"
+			(at 132.08 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-12"
 			(at 132.08 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14675,6 +15247,28 @@
 				)
 			)
 		)
+		(property "Mouser" "595-TPS62933DRLR"
+			(at 55.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-28"
+			(at 55.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "c4cc3930-31e5-40fd-bf6a-c39b3e7d3adf")
 		)
@@ -14943,7 +15537,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 207.01 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14966,6 +15560,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 207.01 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 207.01 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
 			(at 207.01 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15070,7 +15686,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 213.36 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15093,6 +15709,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 213.36 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 213.36 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
 			(at 213.36 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15186,7 +15824,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPD2E2U06DCKR"
+		(property "MPN" "TPD2E2U06QDCKRQ1"
 			(at 49.53 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -15209,6 +15847,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 49.53 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "595-TPD2E2U06QDCKRQ1"
+			(at 49.53 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-32"
 			(at 49.53 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -15349,6 +16009,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 110.49 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 110.49 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36fd6d31-5cf9-41b1-af73-9044dbfc7cd9")
 		)
@@ -15444,7 +16126,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0752K3L"
+		(property "MPN" "RC0402FR-1352K3L"
 			(at 194.31 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15467,6 +16149,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-1352K3L"
+			(at 194.31 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-9"
 			(at 194.31 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15594,6 +16298,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 200.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402JRNPO9BN100"
+			(at 200.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-2"
 			(at 200.66 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15732,6 +16458,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 154.94 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
+			(at 154.94 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68cc4035-c5d0-4674-bd69-cb78a222f8af")
 		)
@@ -15814,7 +16562,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPD2E2U06DCKR"
+		(property "MPN" "TPD2E2U06QDCKRQ1"
 			(at 40.64 127 0)
 			(hide yes)
 			(show_name no)
@@ -15837,6 +16585,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 40.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "595-TPD2E2U06QDCKRQ1"
+			(at 40.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-32"
 			(at 40.64 127 0)
 			(hide yes)
 			(show_name no)
@@ -16057,6 +16827,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-072K2L"
+			(at 193.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-7"
+			(at 193.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5eff4231-3373-47ce-b758-9548cd737dae")
 		)
@@ -16229,7 +17021,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 134.62 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -16252,6 +17044,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 134.62 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 134.62 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
 			(at 134.62 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -16458,6 +17272,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 148.59 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0722K1L"
+			(at 148.59 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-10"
 			(at 148.59 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -16908,6 +17744,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-07100KL"
+			(at 264.16 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-11"
+			(at 264.16 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3702d56d-5706-4613-9646-a281b54daeeb")
 		)
@@ -17025,6 +17883,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 68.58 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 68.58 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
 			(at 68.58 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -17438,7 +18318,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 129.54 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17461,6 +18341,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 129.54 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 129.54 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
 			(at 129.54 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17634,7 +18536,7 @@
 				)
 			)
 		)
-		(property "MPN" "KMR221GLFS"
+		(property "MPN" "KMR231GLFS"
 			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -17657,6 +18559,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 271.78 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "611-KMR231G-LFS"
+			(at 271.78 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-10"
 			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -17769,6 +18693,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 27.94 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "656-DX07S016JA1R1500"
+			(at 27.94 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-14"
 			(at 27.94 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -18087,6 +19033,28 @@
 				)
 			)
 		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 118.11 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
+			(at 118.11 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0edf4ced-c2f8-4cd5-9b1d-d7a5f91c0515")
 		)
@@ -18181,7 +19149,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB105"
+		(property "MPN" "CC0603KRX7R8BB105"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -18204,6 +19172,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 142.24 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC603KRX7R8BB105"
+			(at 142.24 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-1"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -18318,6 +19308,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 102.87 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "621-P33772SDKZ13FA01"
+			(at 102.87 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-2"
 			(at 102.87 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -18480,7 +19492,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESP32-C3-MINI-1U-N4"
+		(property "MPN" "ESP32-C3-MINI-1U-N4X"
 			(at 241.3 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -18503,6 +19515,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 241.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "356-ESP32C3MINI1UN4X"
+			(at 241.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-30"
 			(at 241.3 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -18760,7 +19794,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB105"
+		(property "MPN" "CC0603KRX7R8BB105"
 			(at 271.78 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -18783,6 +19817,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 271.78 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC603KRX7R8BB105"
+			(at 271.78 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-1"
 			(at 271.78 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -18887,7 +19943,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX5R8BB226"
+		(property "MPN" "CC1206MKX5R8BB226"
 			(at 104.14 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -18910,6 +19966,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 104.14 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC1206MKX58BB226"
+			(at 104.14 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-19"
 			(at 104.14 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -19047,6 +20125,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 219.71 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
+			(at 219.71 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "efc03cef-3758-4922-ac74-ed7433d8bb8b")
 		)
@@ -19163,6 +20263,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 76.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-07100KL"
+			(at 76.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-11"
 			(at 76.2 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -19301,6 +20423,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 200.66 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 200.66 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c52c3a0f-4756-46df-b4da-2f921d0fa0be")
 		)
@@ -19382,7 +20526,7 @@
 				)
 			)
 		)
-		(property "MPN" "XAL4030-332MEC"
+		(property "MPN" "7843844020033"
 			(at 187.96 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -19393,7 +20537,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Coilcraft"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 187.96 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -19405,6 +20549,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 187.96 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "710-7843844020033"
+			(at 187.96 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-24"
 			(at 187.96 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -19618,6 +20784,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 264.16 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 264.16 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5483d370-4cf2-4418-b24a-8dbaf32e43be")
 		)
@@ -19710,7 +20898,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -19733,6 +20921,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 82.55 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 82.55 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
 			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -19861,6 +21071,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 91.44 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 91.44 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
 			(at 91.44 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -20067,6 +21299,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 118.11 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-071KL"
+			(at 118.11 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-45"
 			(at 118.11 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20347,6 +21601,28 @@
 				)
 			)
 		)
+		(property "Mouser" "859-LTST-C281KRKT"
+			(at 76.2 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-20"
+			(at 76.2 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e182279a-76c8-4c4f-87c6-cf7336d49ea6")
 		)
@@ -20465,6 +21741,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 85.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-RC0402FR-0731K6L"
+			(at 85.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-7"
 			(at 85.09 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -20603,6 +21901,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 118.11 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 118.11 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84056ca7-a5dc-45ab-899e-88d7d5cd7cb3")
 		)
@@ -20720,6 +22040,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 177.8 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 177.8 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
 			(at 177.8 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -20858,6 +22200,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-RC0402FR-0710KL"
+			(at 227.33 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-54"
+			(at 227.33 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "83c426a8-040e-4a44-a253-08cb4fbda196")
 		)
@@ -20965,6 +22329,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 124.46 71.12 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "621-DMN3009SFG-7"
+			(at 124.46 71.12 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "A-3"
 			(at 124.46 71.12 270)
 			(hide yes)
 			(show_name no)
@@ -21186,6 +22572,28 @@
 				)
 			)
 		)
+		(property "Mouser" "603-CC402JRNPO9BN101"
+			(at 165.1 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "C-8"
+			(at 165.1 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f4c04aab-7a21-4e58-a4f9-d050ca13fef5")
 		)
@@ -21303,6 +22711,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 128.27 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC402KRX7R9BB104"
+			(at 128.27 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-1"
 			(at 128.27 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -21548,7 +22978,7 @@
 				)
 			)
 		)
-		(property "MPN" "XAL4030-222MEC"
+		(property "MPN" "7843844020022"
 			(at 78.74 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -21559,7 +22989,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Coilcraft"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 78.74 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -21571,6 +23001,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 78.74 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "710-7843844020022"
+			(at 78.74 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-23"
 			(at 78.74 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -21830,7 +23282,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC1206KKX7RGBB106"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 20.32 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -21853,6 +23305,28 @@
 			)
 		)
 		(property "Stock" "non"
+			(at 20.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser" "603-CC126KKX7R8BB106"
+			(at 20.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sachet" "B-18"
 			(at 20.32 30.48 0)
 			(hide yes)
 			(show_name no)
