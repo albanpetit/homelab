@@ -20,8 +20,8 @@
 //! signal is inverted: GPIO high = fan input low. [`crate::fans`] handles it.
 
 use esp_hal::peripherals::{
-    FROM_CPU_INTR0, GPIO0, GPIO1, GPIO4, GPIO5, GPIO6, GPIO7, GPIO8, GPIO10, GPIO20, I2C0, LEDC,
-    Peripherals, RMT, TIMG0,
+    DMA_CH0, FROM_CPU_INTR0, GPIO0, GPIO1, GPIO4, GPIO5, GPIO6, GPIO7, GPIO8, GPIO10, GPIO20, I2C0,
+    LEDC, Peripherals, SPI2, TIMG0,
 };
 
 /// PWM gate and tachometer input of one fan connector.
@@ -46,7 +46,9 @@ pub struct Board {
     pub scl: GPIO8<'static>,
 
     pub rgb_data: GPIO20<'static>,
-    pub rmt: RMT<'static>,
+    /// SPI2 + DMA generate the WS2812B waveform (MOSI on IO20).
+    pub rgb_spi: SPI2<'static>,
+    pub rgb_dma: DMA_CH0<'static>,
 }
 
 impl Board {
@@ -72,7 +74,8 @@ impl Board {
             sda: p.GPIO7,
             scl: p.GPIO8,
             rgb_data: p.GPIO20,
-            rmt: p.RMT,
+            rgb_spi: p.SPI2,
+            rgb_dma: p.DMA_CH0,
         }
     }
 }

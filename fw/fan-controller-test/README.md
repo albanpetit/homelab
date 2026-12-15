@@ -7,10 +7,13 @@ What it does, in this order:
 
 1. Holds the WS2812B data line (IO20) low, so the AHCT125 buffer cannot
    back-feed the 5 V rail while it is off.
-2. Starts the three fan PWM outputs at 25 kHz, 50 % duty.
+2. Starts the three fan PWM outputs at 25 kHz, at the duty set in
+   `config.rs` (`FAN_DUTY_PCT`, 100 %).
 3. Asks the AP33772S for 12 V over I2C and waits until VOUT is above 11 V.
    On failure it logs the reason and retries every 5 s.
-4. Lights the 48 LEDs in static blue once the 5 V rail is up.
+4. Lights the 48 LEDs in static blue 1 s after 12 V is up (5 V soft-start
+   and fan spin-up), colour per fan in `FAN_LED_COLORS`, then re-sends the
+   frame every second (`LED_REFRESH_MS`, 0 to disable).
 5. Every 2 s, logs the RPM of each fan and the VBUS voltage, current and
    temperature measured by the AP33772S.
 
@@ -31,7 +34,7 @@ the UDP telemetry.
 | `src/config.rs`    | Test values: fan duty, LED colour and brightness, PD voltage, timeouts |
 | `src/pd.rs`        | AP33772S driver: source PDOs, 12 V request, measurements, faults      |
 | `src/fans.rs`      | LEDC PWM (inverted by the 2N7002), tachometer tasks, RPM              |
-| `src/leds.rs`      | IO20 hold-low, then WS2812B chain on the RMT                          |
+| `src/leds.rs`      | IO20 hold-low, then WS2812B chain driven by SPI2 + DMA                |
 
 ## Pin map
 

@@ -7,7 +7,7 @@ use smart_leds::RGB8;
 // ---------------------------------------------------------------------------
 
 /// Fan speed requested by the test, in percent of the PWM duty seen by the fan.
-pub const FAN_DUTY_PCT: u8 = 50;
+pub const FAN_DUTY_PCT: u8 = 100;
 
 /// PWM frequency required by the Intel 4-wire fan specification.
 pub const FAN_PWM_FREQ_HZ: u32 = 25_000;
@@ -28,8 +28,14 @@ pub const FAN_COUNT: usize = 3;
 /// Total number of LEDs on the chain.
 pub const LED_COUNT: usize = LEDS_PER_FAN * FAN_COUNT;
 
-/// Static colour shown by the test.
-pub const LED_COLOR: RGB8 = RGB8 { r: 0, g: 0, b: 255 };
+/// Colour of the test.
+pub const BLUE: RGB8 = RGB8 { r: 0, g: 0, b: 255 };
+
+/// Static colour of each fan ring (fan 1, fan 2, fan 3).
+/// To diagnose the chain, give each fan its own colour, e.g.
+/// `[RGB8 { r: 255, g: 0, b: 0 }, RGB8 { r: 0, g: 255, b: 0 }, BLUE]`:
+/// a ring showing another fan's colour or a mix points to a bit shift.
+pub const FAN_LED_COLORS: [RGB8; FAN_COUNT] = [BLUE; FAN_COUNT];
 
 /// Global brightness, 0-255. 128 keeps the 5 V rail well below its limit
 /// (48 LEDs with the blue die only, about 0.5 A).
@@ -59,8 +65,14 @@ pub const PD_VOUT_TIMEOUT_MS: u64 = 3_000;
 /// Delay before a new attempt when the negotiation fails.
 pub const PD_RETRY_DELAY_MS: u64 = 5_000;
 
-/// Delay given to the 5 V buck soft-start before the first LED frame.
-pub const RAIL_5V_SETTLE_MS: u64 = 50;
+/// Delay between the 12 V contract and the first LED frame. At plug-in the
+/// fans spin up and the LEDs power on at the same time; waiting lets the 5 V
+/// rail and the LED controllers settle before they receive data.
+pub const LED_START_DELAY_MS: u64 = 1_000;
+
+/// The LED frame is sent again at this period, so a frame lost during a
+/// supply dip is corrected within one period. 0 disables the refresh.
+pub const LED_REFRESH_MS: u64 = 1_000;
 
 // ---------------------------------------------------------------------------
 // Monitoring

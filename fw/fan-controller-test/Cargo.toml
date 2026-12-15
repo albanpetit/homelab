@@ -27,9 +27,8 @@ esp-backtrace = { version = "0.20.0", features = ["esp32c3", "panic-handler", "p
 esp-println   = { version = "0.18.0", features = ["esp32c3", "log-04"] }
 log           = "0.4.27"
 
-# WS2812B driver on top of the RMT peripheral
-esp-hal-smartled = "0.18.0"
-smart-leds       = "0.4.0"
+# RGB colour type and brightness scaling (WS2812B encoder in src/leds.rs)
+smart-leds = "0.4.0"
 
 critical-section = "1.2.0"
 static_cell      = "2.1.1"
