@@ -8,7 +8,7 @@ resources:
   - deployment.yaml
   - ingress.yaml
   - backup.yaml
-# Version to run: a commit of albanpetit/makerstorage (v0.16.1).
+# Version to run: a commit of albanpetit/makerstorage (v0.16.2).
 images:
   - name: ghcr.io/albanpetit/makerstorage
-    newTag: 0bb077e667dadbf5d1b4009a4649b0dbdd1f3964
+    newTag: b0f95e291a684cec9f1c817fdc13ebebd84f5505
