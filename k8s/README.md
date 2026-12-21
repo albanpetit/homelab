@@ -7,6 +7,8 @@ source of truth: if a node is lost, reinstall k3s and re-apply everything.
 | ---------------------- | ---------------------------------------------------------- |
 | `infra/monitoring/`    | kube-prometheus-stack (Prometheus, Grafana) and dashboards |
 | `infra/cloudflared/`   | Cloudflare Tunnel `cluster-0`, pointing to Traefik         |
+| `infra/traefik/`       | Settings added to the Traefik installed by k3s             |
+| `node/`                | Files to install on the nodes themselves (AppArmor)        |
 | `apps/`                | One folder (and one namespace) per public app              |
 
 ## Tools on the Mac
@@ -45,6 +47,7 @@ written to disk), then applies its `kustomization.yaml`:
 
 ```
 k8s/apply.sh k8s/infra/monitoring
+k8s/apply.sh k8s/infra/traefik
 k8s/apply.sh k8s/infra/cloudflared
 ```
 
@@ -70,3 +73,9 @@ hostname can be moved (and moved back) one at a time.
 
 Its token goes in `infra/cloudflared/token.sops.yaml` (a placeholder until the
 tunnel exists). Paste it with `sops k8s/infra/cloudflared/token.sops.yaml`.
+
+## AppArmor on Ubuntu 26.04
+
+The default container profile blocks signals between processes of a same
+container, which hangs MySQL. `node/apparmor-k3s-default` fixes it. Install it
+on each node before applying `apps/defijulesverne` (commands in the file).
