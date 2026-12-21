@@ -1,0 +1,25 @@
+# Both volumes live on node-0's disk (local-path): deleting a claim deletes
+# its data.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: makerstorage-storage
+  namespace: makerstorage
+spec:
+  storageClassName: local-path
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 10Gi
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: makerstorage-backups
+  namespace: makerstorage
+spec:
+  storageClassName: local-path
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 5Gi
