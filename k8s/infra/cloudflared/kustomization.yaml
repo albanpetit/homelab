@@ -3,4 +3,5 @@ kind: Kustomization
 # Secrets (*.sops.yaml) are applied by k8s/apply.sh, not by kustomize.
 resources:
   - namespace.yaml
+  - network-policy.yaml
   - deployment.yaml

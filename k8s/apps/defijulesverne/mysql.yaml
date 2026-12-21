@@ -32,12 +32,15 @@ spec:
         app.kubernetes.io/name: mysql
     spec:
       terminationGracePeriodSeconds: 60
+      automountServiceAccountToken: false
       # Start directly as the application's user, without going through root.
       securityContext:
         runAsNonRoot: true
         runAsUser: 999
         runAsGroup: 999
         fsGroup: 999
+        seccompProfile:
+          type: RuntimeDefault
         # Fixed profile, to install on the node: k8s/node/apparmor-k3s-default
         appArmorProfile:
           type: Localhost
@@ -82,6 +85,10 @@ spec:
               memory: 512Mi
             limits:
               memory: 1Gi
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
           volumeMounts:
             - name: data
               mountPath: /var/lib/mysql
