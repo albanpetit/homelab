@@ -139,6 +139,7 @@ Le scope est attendu sur chaque commit, comme dans le `README.md` :
 | `mcad` | Modélisation 3D, mécanique, exports STEP/STL/DXF/3MF (`mcad/`)      |
 | `fw`   | Firmware embarqué (`firmware/`)                                     |
 | `doc`  | Documentation utilisateur ou développeur (`doc/`)                   |
+| `k8s`  | Manifests du cluster k3s, secrets SOPS (`k8s/`, `.sops.yaml`)       |
 | `repo` | Structure du dépôt, scripts, configuration, `.gitignore`, `.claude/` |
 
 Si un changement touche vraiment plusieurs zones à la fois (déplacement global de dossiers, par exemple), utilise `repo`.

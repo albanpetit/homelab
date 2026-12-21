@@ -13,6 +13,7 @@ The frame is made of 20x20 aluminium extrusion. It is closed with laser-cut pane
 | `mcad/`     | Mechanical design (SolidCraft) and exports: STEP, STL, DXF, 3MF |
 | `ecad/`     | Electronic design (KiCad) and fabrication files                 |
 | `fw/`       | Embedded firmware                                               |
+| `k8s/`      | Manifests of the k3s cluster (see `k8s/README.md`)              |
 | `doc/`      | Documentation and images                                        |
 | `extra/`    | Miscellaneous files                                             |
 
@@ -69,6 +70,7 @@ type(scope): description
 - `ecad`: schematic, PCB, electronic components
 - `mcad`: 3D modelling, mechanics, exports (STEP, STL, DXF, 3MF)
 - `fw`: embedded firmware
+- `k8s`: Kubernetes manifests of the cluster
 - `doc`: user or developer documentation
 - `repo`: repository structure, scripts, configuration
 
