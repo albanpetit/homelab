@@ -56,3 +56,16 @@ gerber.zip
 
 # SolidCraft
 *.sc.bak
+
+# Kubernetes / secrets
+## Cluster credentials
+kubeconfig
+*.kubeconfig
+## age private keys (SOPS)
+*.agekey
+keys.txt
+## Environment files and decrypted secrets
+.env
+.env.*
+*.dec.yaml
+*.decrypted.yaml
