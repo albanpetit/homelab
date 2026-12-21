@@ -1,0 +1,41 @@
+# Nightly backup of the databases and uploads, replacing the Backup workflow
+# that ran on serveur-0. Keeps the newest 7 archives on node-0's disk: copy
+# them elsewhere to survive the loss of the node.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: makerstorage-backup
+  namespace: makerstorage
+spec:
+  schedule: "17 3 * * *"
+  timeZone: Etc/UTC
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 1
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 1
+      template:
+        spec:
+          restartPolicy: Never
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 1000
+            runAsGroup: 1000
+            fsGroup: 1000
+          containers:
+            - name: backup
+              image: ghcr.io/albanpetit/makerstorage
+              command: ["bash", "/rails/bin/backup-storage", "--out", "/rails/backups"]
+              volumeMounts:
+                - name: storage
+                  mountPath: /rails/storage
+                - name: backups
+                  mountPath: /rails/backups
+          volumes:
+            - name: storage
+              persistentVolumeClaim:
+                claimName: makerstorage-storage
+            - name: backups
+              persistentVolumeClaim:
+                claimName: makerstorage-backups

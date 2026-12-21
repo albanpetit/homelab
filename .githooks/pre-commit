@@ -1,0 +1,28 @@
+#!/bin/sh
+# Pre-commit hook: block secrets before they reach the history.
+# Install once per clone with: ln -sf ../../.githooks/pre-commit .git/hooks/pre-commit
+set -e
+
+# 1. Scan staged changes for secrets.
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks git --pre-commit --staged --redact --no-banner
+else
+  echo "pre-commit: gitleaks is not installed (brew install gitleaks)" >&2
+  exit 1
+fi
+
+# 2. Every staged Kubernetes Secret must be SOPS-encrypted.
+status=0
+for f in $(git diff --cached --name-only --diff-filter=ACM -- 'k8s/*.yaml' 'k8s/*.yml'); do
+  if git show ":$f" | grep -Eq '^kind:[[:space:]]*Secret[[:space:]]*$'; then
+    case "$f" in
+      *.sops.yaml|*.sops.yml) ;;
+      *) echo "pre-commit: $f is a Secret but is not named *.sops.yaml" >&2; status=1; continue ;;
+    esac
+    if ! git show ":$f" | grep -q '^sops:'; then
+      echo "pre-commit: $f is not encrypted (run: sops -e -i $f)" >&2
+      status=1
+    fi
+  fi
+done
+exit $status

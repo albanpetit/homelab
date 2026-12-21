@@ -1,0 +1,57 @@
+# AppArmor profile for containers on Ubuntu 26.04 nodes.
+#
+# Copy of containerd's default profile (cri-containerd.apparmor.d) with one
+# fix: AppArmor 5 labels container processes "<profile>//&unconfined", which
+# the default rule does not match, so processes of a same container cannot
+# signal each other. gosu then spins at 100% CPU and mysqld never finishes
+# its initialization.
+#
+# Install on the node (loaded again at each boot):
+#   sudo install -m 644 apparmor-k3s-default /etc/apparmor.d/k3s-default
+#   sudo apparmor_parser -r /etc/apparmor.d/k3s-default
+# Pods use it with securityContext.appArmorProfile:
+#   type: Localhost
+#   localhostProfile: k3s-default
+
+abi <abi/4.0>,
+include <tunables/global>
+
+profile k3s-default flags=(attach_disconnected,mediate_deleted) {
+  include <abstractions/base>
+
+  network,
+  capability,
+  file,
+  umount,
+
+  # The host and the container runtime may signal container processes.
+  signal (receive) peer=unconfined,
+  signal (receive) peer=runc,
+  signal (receive) peer=crun,
+  # Container processes may signal each other.
+  signal (send,receive) peer=k3s-default,
+  signal (send,receive) peer="k3s-default//&unconfined",
+
+  deny @{PROC}/* w,
+  deny @{PROC}/{[^1-9],[^1-9][^0-9],[^1-9s][^0-9y][^0-9s],[^1-9][^0-9][^0-9][^0-9]*}/** w,
+  deny @{PROC}/sys/[^k]** w,
+  deny @{PROC}/sys/kernel/{?,??,[^s][^h][^m]**} w,
+  deny @{PROC}/sysrq-trigger rwklx,
+  deny @{PROC}/mem rwklx,
+  deny @{PROC}/kmem rwklx,
+  deny @{PROC}/kcore rwklx,
+
+  deny mount,
+
+  deny /sys/[^f]*/** wklx,
+  deny /sys/f[^s]*/** wklx,
+  deny /sys/fs/[^c]*/** wklx,
+  deny /sys/fs/c[^g]*/** wklx,
+  deny /sys/fs/cg[^r]*/** wklx,
+  deny /sys/firmware/** rwklx,
+  deny /sys/devices/virtual/powercap/** rwklx,
+  deny /sys/kernel/security/** rwklx,
+
+  ptrace (trace,read,tracedby,readby) peer=k3s-default,
+  ptrace (trace,read,tracedby,readby) peer="k3s-default//&unconfined",
+}

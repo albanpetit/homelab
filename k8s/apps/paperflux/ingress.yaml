@@ -1,0 +1,20 @@
+# Traefik routes paperflux.albanpetit.com to PaperFlux. In Cloudflare, it is
+# a public hostname of the cluster-0 tunnel pointing to Traefik.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: paperflux
+  namespace: paperflux
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: paperflux.albanpetit.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: paperflux
+                port:
+                  name: http

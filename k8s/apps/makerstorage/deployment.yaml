@@ -1,0 +1,109 @@
+# Makerstorage (Rails, SQLite, Active Storage on disk).
+# SQLite allows a single instance: one replica, and the old pod must stop
+# before the new one starts (Recreate).
+# The version is pinned in kustomization.yaml, not "latest", because a new
+# version migrates the database when it starts.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: makerstorage
+  namespace: makerstorage
+  labels:
+    app.kubernetes.io/name: makerstorage
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: makerstorage
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: makerstorage
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
+      containers:
+        - name: web
+          image: ghcr.io/albanpetit/makerstorage
+          ports:
+            - name: http
+              containerPort: 8080
+          # Same values as config/deploy.yml (Kamal) in albanpetit/makerstorage.
+          env:
+            # Thruster listens here instead of port 80 (non-root container).
+            - name: HTTP_PORT
+              value: "8080"
+            - name: APP_HOST
+              value: app.makerstorage.io
+            - name: ALLOWED_HOSTS
+              value: app.makerstorage.io
+            - name: FORCE_SSL
+              value: "true"
+            - name: APP_PROTOCOL
+              value: https
+            - name: NETWORK_PRINTING
+              value: "false"
+            - name: CSP_ENFORCE
+              value: "true"
+            - name: ORGANIZATION_STORAGE_QUOTA
+              value: 1GB
+            - name: MAX_ORGANIZATIONS_PER_USER
+              value: "10"
+            - name: PRIVACY_POLICY_URL
+              value: https://makerstorage.io/privacy/
+            - name: LEGAL_NOTICE_URL
+              value: https://makerstorage.io/legal/
+            - name: SOLID_QUEUE_IN_PUMA
+              value: "true"
+          # RAILS_MASTER_KEY, MAILER_SENDER and SMTP_*
+          envFrom:
+            - secretRef:
+                name: makerstorage
+          startupProbe:
+            httpGet:
+              path: /up
+              port: http
+            periodSeconds: 3
+            failureThreshold: 60
+          readinessProbe:
+            httpGet:
+              path: /up
+              port: http
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /up
+              port: http
+            periodSeconds: 15
+            timeoutSeconds: 5
+          resources:
+            requests:
+              cpu: 50m
+              memory: 512Mi
+            limits:
+              memory: 1536Mi
+          volumeMounts:
+            - name: storage
+              mountPath: /rails/storage
+      volumes:
+        - name: storage
+          persistentVolumeClaim:
+            claimName: makerstorage-storage
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: makerstorage
+  namespace: makerstorage
+spec:
+  selector:
+    app.kubernetes.io/name: makerstorage
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
