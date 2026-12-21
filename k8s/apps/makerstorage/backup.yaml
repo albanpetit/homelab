@@ -18,15 +18,26 @@ spec:
       template:
         spec:
           restartPolicy: Never
+          automountServiceAccountToken: false
           securityContext:
             runAsNonRoot: true
             runAsUser: 1000
             runAsGroup: 1000
             fsGroup: 1000
+            seccompProfile:
+              type: RuntimeDefault
+            # Fixed profile, to install on the node: k8s/node/apparmor-k3s-default
+            appArmorProfile:
+              type: Localhost
+              localhostProfile: k3s-default
           containers:
             - name: backup
               image: ghcr.io/albanpetit/makerstorage
               command: ["bash", "/rails/bin/backup-storage", "--out", "/rails/backups"]
+              securityContext:
+                allowPrivilegeEscalation: false
+                capabilities:
+                  drop: ["ALL"]
               volumeMounts:
                 - name: storage
                   mountPath: /rails/storage

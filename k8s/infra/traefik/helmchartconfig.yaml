@@ -11,3 +11,7 @@ spec:
   valuesContent: |-
     additionalArguments:
       - --entryPoints.web.forwardedHeaders.trustedIPs=10.42.0.0/16
+    # Not on the home network: sites are only reached through the tunnel.
+    service:
+      spec:
+        type: ClusterIP

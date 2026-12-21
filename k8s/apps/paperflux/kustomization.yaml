@@ -3,5 +3,10 @@ kind: Kustomization
 # Secrets (*.sops.yaml) are applied by k8s/apply.sh, not by kustomize.
 resources:
   - namespace.yaml
+  - network-policy.yaml
   - deployment.yaml
   - ingress.yaml
+# Version to run: a commit of albanpetit/paperflux.
+images:
+  - name: ghcr.io/albanpetit/paperflux
+    newTag: c9c7efc6a156c5cda1bb7ef7c69413b17d86e7fa

@@ -79,3 +79,12 @@ tunnel exists). Paste it with `sops k8s/infra/cloudflared/token.sops.yaml`.
 The default container profile blocks signals between processes of a same
 container, which hangs MySQL. `node/apparmor-k3s-default` fixes it. Install it
 on each node before applying `apps/defijulesverne` (commands in the file).
+
+## Isolation between apps
+
+- Each public namespace has a `network-policy.yaml`: an app accepts requests
+  from Traefik only, and reaches the internet but not the other apps, the nodes
+  or the home network. A new app needs its own.
+- Traefik is not exposed on the home network and accepts the tunnel only.
+- These namespaces enforce the `restricted` Pod Security level: pods that run
+  as root or keep extra privileges are refused.
